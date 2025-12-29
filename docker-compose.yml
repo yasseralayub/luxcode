@@ -1,0 +1,14 @@
+version: "3.9"
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: luxcode
+      POSTGRES_PASSWORD: luxcode
+      POSTGRES_DB: luxcode
+    ports:
+      - "5432:5432"
+    volumes:
+      - luxcode_pg:/var/lib/postgresql/data
+volumes:
+  luxcode_pg:
